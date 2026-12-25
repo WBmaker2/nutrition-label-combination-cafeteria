@@ -47,7 +47,7 @@
 - [ ] **Step 1: Scaffold project**
 
 ```bash
-cd /Users/kimhongnyeon/Dev/cursor/nutrition-label-combination-cafeteria
+cd ~/Dev/cursor/nutrition-label-combination-cafeteria
 npm create vite@latest . -- --template react-ts
 ```
 

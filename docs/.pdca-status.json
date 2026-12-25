@@ -19,7 +19,7 @@
         "started": "2026-07-27T13:49:15.968Z",
         "lastUpdated": "2026-07-27T14:00:07.609Z"
       },
-      "lastFile": "/Users/kimhongnyeon/Dev/cursor/nutrition-label-combination-cafeteria/src/App.tsx"
+      "lastFile": "~/Dev/cursor/nutrition-label-combination-cafeteria/src/App.tsx"
     },
     "data": {
       "phase": "do",
@@ -32,7 +32,7 @@
         "started": "2026-07-27T13:56:41.361Z",
         "lastUpdated": "2026-07-27T14:00:21.778Z"
       },
-      "lastFile": "/Users/kimhongnyeon/Dev/cursor/nutrition-label-combination-cafeteria/src/data/foodCards.test.ts"
+      "lastFile": "~/Dev/cursor/nutrition-label-combination-cafeteria/src/data/foodCards.test.ts"
     },
     "core": {
       "phase": "do",
@@ -45,7 +45,7 @@
         "started": "2026-07-27T21:28:35.495Z",
         "lastUpdated": "2026-07-27T21:28:35.495Z"
       },
-      "lastFile": "/Users/kimhongnyeon/.claude/plugins/cache/bkit-marketplace/bkit/1.5.5/lib/core/io.js"
+      "lastFile": "~/.claude/plugins/cache/bkit-marketplace/bkit/1.5.5/lib/core/io.js"
     }
   },
   "pipeline": {
